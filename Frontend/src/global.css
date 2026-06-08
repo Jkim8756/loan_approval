@@ -1,0 +1,38 @@
+:root {
+  --font-display:
+    Spline Sans, Inter, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji,
+    Segoe UI Symbol, Noto Color Emoji;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
+  --font-rounded: 'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+}
+
+.statement-file-input {
+  color: #1f2937;
+  font-family: var(--font-display);
+  font-size: 14px;
+}
+
+.statement-file-input::file-selector-button {
+  background: #ffffff;
+  border: 1px solid #b9c8d8;
+  border-radius: 6px;
+  color: #27496d;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 800;
+  margin-right: 14px;
+  padding: 10px 14px;
+}
